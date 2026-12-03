@@ -1,7 +1,7 @@
 ---
 title: "Build an AI Agent from Scratch (WIP)"
 description: ""
-publishDate: 2026-11-12
+publishDate: 2026-12-03
 draft: false
 tags: []
 sources:
